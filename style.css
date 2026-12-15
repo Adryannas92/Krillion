@@ -571,3 +571,18 @@ button {
     touch-action: manipulation;
 }
 
+
+/* UNLIMITED ANSWER ATTEMPTS */
+
+#retry-message {
+    background: #f5eddb;
+    border: 1px solid #cbb68b;
+    border-radius: 10px;
+    color: #806737;
+    padding: 12px;
+    margin: 12px 0;
+    font-size: 14px;
+    text-align: center;
+    line-height: 1.5;
+}
+

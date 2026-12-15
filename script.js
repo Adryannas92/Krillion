@@ -318,6 +318,36 @@ function submitAnswer(timeout = false) {
         return;
     }
 
+    let retryMessage = document.getElementById("retry-message");
+
+    if (!retryMessage) {
+        retryMessage = document.createElement("p");
+        retryMessage.id = "retry-message";
+        retryMessage.setAttribute("role", "status");
+        $("answer-form").after(retryMessage);
+    }
+
+    if (!timeout) {
+        const attempt = checkAnswer(
+            dailyQuestions[currentQuestion],
+            answer
+        );
+
+        if (!attempt.correct) {
+            retryMessage.textContent =
+                "Nincs az adatbázisban. Próbálkozz újra, még van időd!";
+
+            retryMessage.hidden = false;
+
+            $("answer-input").focus();
+            $("answer-input").select();
+
+            return;
+        }
+    }
+
+    retryMessage.hidden = true;
+
     answered = true;
 
     clearInterval(timerInterval);
@@ -525,3 +555,4 @@ $("statistics").addEventListener("click", () => {
 updateDailyDate();
 
 setInterval(updateDailyDate, 60000);
+
