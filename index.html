@@ -1,0 +1,140 @@
+﻿<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f7f3e9">
+    <title>Krillion HU</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <header>
+            <span class="logo-icon">K</span>
+            <h1>KRILLION<span> HU</span></h1>
+            <p>Gondolkodj gyorsan. Játssz együtt.</p>
+        </header>
+
+        <section class="daily-card">
+            <span class="daily-label">DAILY CHALLENGE</span>
+            <h2>Napi kihívás</h2>
+            <p id="daily-date"></p>
+
+            <div class="game-info">
+                <div>
+                    <strong>5</strong>
+                    <span>Kérdés</span>
+                </div>
+                <div>
+                    <strong>30 mp</strong>
+                    <span>Kérdésenként</span>
+                </div>
+                <div>
+                    <strong>2-10</strong>
+                    <span>Játékos</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="menu">
+
+            <button id="create-room" class="menu-button primary">
+                <strong>Szoba létrehozása</strong>
+                <span>Hívd meg a barátaidat!</span>
+            </button>
+
+            <button id="join-room" class="menu-button">
+                <strong>Csatlakozás</strong>
+                <span>Játék szobakóddal</span>
+            </button>
+
+            <div class="secondary-menu">
+                <button id="leaderboard">Ranglista</button>
+                <button id="statistics">Statisztikák</button>
+            </div>
+
+        </section>
+
+                <button id="solo-mode" class="menu-button solo-button">
+            <strong>Napi kihívás indítása</strong>
+            <span>Egyjátékos mód</span>
+        </button>
+
+        <section id="game-screen" hidden>
+
+            <div class="game-top">
+                <span id="question-counter"></span>
+                <span id="total-score">0 pont</span>
+            </div>
+
+            <div id="progress-bar"></div>
+
+            <div class="timer-circle">
+                <strong id="timer">30</strong>
+                <small>MÁSODPERC</small>
+            </div>
+
+            <div class="question-card">
+                <p id="question-category"></p>
+                <h2 id="question-text"></h2>
+
+                <form id="answer-form">
+                    <input
+                        id="answer-input"
+                        type="text"
+                        placeholder="Írd ide a válaszodat..."
+                        autocomplete="off"
+                        autocapitalize="off"
+                        spellcheck="false"
+                        maxlength="150"
+                    >
+                    <button id="submit-answer" class="primary" type="submit">
+                        Válasz beküldése
+                    </button>
+                </form>
+
+                <div id="answer-feedback" hidden>
+                    <h2 id="rarity-name"></h2>
+                    <p id="earned-points"></p>
+                    <p id="answer-message"></p>
+                    <button id="next-question">Következő kérdés</button>
+                </div>
+            </div>
+
+        </section>
+
+        <section id="result-screen" hidden>
+            <div class="question-card">
+                <p class="daily-label">DAILY RESULT</p>
+                <h2>Napi eredményed</h2>
+                <div id="final-score"></div>
+                <p id="result-message"></p>
+                <div id="result-details"></div>
+                <button id="show-answers">Lehetséges válaszok</button>
+                <div id="all-answers" hidden></div>
+                <button id="back-home">Vissza a főmenübe</button>
+            </div>
+        </section>
+<p id="status" role="status"></p>
+
+        <footer>
+            <p>Magyar kérdések. Magyar és angol válaszok.</p>
+            <p>Új kihívás minden nap.</p>
+            <small>Krillion HU | 2026</small>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+<script src="autocorrect.js"></script>
+
+<script src="profile.js"></script>
+<script src="statistics.js"></script>
+<script src="share.js"></script>
+</body>
+</html>
+
+
+
