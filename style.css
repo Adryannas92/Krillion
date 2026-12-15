@@ -586,3 +586,57 @@ button {
     line-height: 1.5;
 }
 
+
+/* DAILY STATISTICS */
+
+#stats-dialog {
+    box-sizing: border-box;
+    max-height: 85vh;
+    overflow-y: auto;
+}
+
+.daily-stat-score {
+    font-size: 38px;
+    font-weight: bold;
+    color: #94794a;
+    margin: 15px 0;
+}
+
+.rarity-stat,
+.history-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 4px;
+    border-bottom: 1px solid #e5dcc9;
+    text-align: left;
+}
+
+.rarity-stat strong,
+.history-row strong {
+    margin-left: auto;
+    color: #94794a;
+}
+
+.rarity-dot {
+    width: 14px;
+    height: 14px;
+    border-radius: 4px;
+}
+
+.history-list {
+    max-height: 220px;
+    overflow-y: auto;
+    margin-bottom: 20px;
+}
+
+#stats-dialog h3 {
+    color: #806737;
+    margin-top: 24px;
+}
+
+#close-stats {
+    width: 100%;
+    margin-top: 16px;
+}
+
